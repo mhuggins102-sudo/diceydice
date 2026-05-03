@@ -1,0 +1,8 @@
+[
+  { "id": "r4_a", "cost": { "kind": "sumMin", "min": 16 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 12 } }] },
+  { "id": "r4_b", "cost": { "kind": "sumExact", "total": 15 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 10 } }, { "kind": "token", "token": "reroll" }] },
+  { "id": "r4_c", "cost": { "kind": "sumMinWithColor", "min": 14, "color": "red", "count": 2 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 12 } }] },
+  { "id": "r4_d", "cost": { "kind": "sumMinWithColor", "min": 14, "color": "blue", "count": 2 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 12 } }] },
+  { "id": "r4_e", "cost": { "kind": "set", "pattern": "threeOfAKind" }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 12 } }, { "kind": "token", "token": "reroll" }] },
+  { "id": "r4_f", "cost": { "kind": "set", "pattern": "threeColors" }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 10 } }, { "kind": "addDie", "die": { "color": "blue", "faces": 10 } }] }
+]

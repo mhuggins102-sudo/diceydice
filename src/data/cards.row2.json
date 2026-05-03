@@ -1,0 +1,14 @@
+[
+  { "id": "r2_a", "cost": { "kind": "sumMin", "min": 9 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }] },
+  { "id": "r2_b", "cost": { "kind": "sumMin", "min": 10 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 6 } }] },
+  { "id": "r2_c", "cost": { "kind": "sumMinWithColor", "min": 8, "color": "red", "count": 1 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }, { "kind": "token", "token": "reroll" }] },
+  { "id": "r2_d", "cost": { "kind": "sumMinWithColor", "min": 8, "color": "blue", "count": 1 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 6 } }, { "kind": "token", "token": "reroll" }] },
+  { "id": "r2_e", "cost": { "kind": "sumExact", "total": 11 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 8 } }] },
+  { "id": "r2_f", "cost": { "kind": "sumExact", "total": 12 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 8 } }] },
+  { "id": "r2_g", "cost": { "kind": "set", "pattern": "pair" }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 6 } }, { "kind": "addDie", "die": { "color": "white", "faces": 6 } }] },
+  { "id": "r2_h", "cost": { "kind": "set", "pattern": "run3" }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 8 } }] },
+  { "id": "r2_i", "cost": { "kind": "sumMin", "min": 11 }, "rewards": [{ "kind": "token", "token": "reroll" }, { "kind": "token", "token": "convertColor" }] },
+  { "id": "r2_j", "cost": { "kind": "sumMinWithColor", "min": 9, "color": "white", "count": 2 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 8 } }] },
+  { "id": "r2_k", "cost": { "kind": "sumMin", "min": 12 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }, { "kind": "addDie", "die": { "color": "blue", "faces": 6 } }] },
+  { "id": "r2_l", "cost": { "kind": "sumMin", "min": 10 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 8 } }] }
+]

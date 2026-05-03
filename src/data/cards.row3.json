@@ -1,0 +1,11 @@
+[
+  { "id": "r3_a", "cost": { "kind": "sumMin", "min": 12 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 8 } }, { "kind": "token", "token": "reroll" }] },
+  { "id": "r3_b", "cost": { "kind": "sumMin", "min": 13 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 8 } }] },
+  { "id": "r3_c", "cost": { "kind": "sumMin", "min": 14 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 8 } }] },
+  { "id": "r3_d", "cost": { "kind": "sumExact", "total": 13 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 10 } }] },
+  { "id": "r3_e", "cost": { "kind": "sumMinWithColor", "min": 11, "color": "red", "count": 2 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 10 } }] },
+  { "id": "r3_f", "cost": { "kind": "sumMinWithColor", "min": 11, "color": "blue", "count": 2 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 10 } }] },
+  { "id": "r3_g", "cost": { "kind": "set", "pattern": "threeOfAKind" }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 10 } }, { "kind": "token", "token": "convertColor" }] },
+  { "id": "r3_h", "cost": { "kind": "set", "pattern": "threeColors" }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 8 } }, { "kind": "addDie", "die": { "color": "blue", "faces": 8 } }] },
+  { "id": "r3_i", "cost": { "kind": "set", "pattern": "run3" }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 10 } }] }
+]

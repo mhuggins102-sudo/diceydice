@@ -1,0 +1,5 @@
+[
+  { "id": "r5_apex_sum", "cost": { "kind": "sumMin", "min": 18 }, "rewards": [] },
+  { "id": "r5_apex_colors", "cost": { "kind": "set", "pattern": "threeColors" }, "rewards": [] },
+  { "id": "r5_apex_three", "cost": { "kind": "set", "pattern": "threeOfAKind" }, "rewards": [] }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": "r1_a", "cost": { "kind": "sumMin", "min": 4 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 6 } }] },
+  { "id": "r1_b", "cost": { "kind": "sumMin", "min": 5 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 6 } }] },
+  { "id": "r1_c", "cost": { "kind": "sumMin", "min": 6 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 6 } }] },
+  { "id": "r1_d", "cost": { "kind": "sumMin", "min": 7 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }] },
+  { "id": "r1_e", "cost": { "kind": "sumMin", "min": 7 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 6 } }] },
+  { "id": "r1_f", "cost": { "kind": "sumExact", "total": 6 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }] },
+  { "id": "r1_g", "cost": { "kind": "sumExact", "total": 8 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 6 } }] },
+  { "id": "r1_h", "cost": { "kind": "sumMin", "min": 5 }, "rewards": [{ "kind": "token", "token": "reroll" }] },
+  { "id": "r1_i", "cost": { "kind": "sumMin", "min": 6 }, "rewards": [{ "kind": "token", "token": "convertColor" }] },
+  { "id": "r1_j", "cost": { "kind": "sumMinWithColor", "min": 6, "color": "red", "count": 1 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }] },
+  { "id": "r1_k", "cost": { "kind": "sumMinWithColor", "min": 6, "color": "blue", "count": 1 }, "rewards": [{ "kind": "addDie", "die": { "color": "blue", "faces": 6 } }] },
+  { "id": "r1_l", "cost": { "kind": "set", "pattern": "pair" }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 6 } }] },
+  { "id": "r1_m", "cost": { "kind": "sumMin", "min": 8 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 6 } }, { "kind": "addDie", "die": { "color": "white", "faces": 6 } }] },
+  { "id": "r1_n", "cost": { "kind": "sumExact", "total": 9 }, "rewards": [{ "kind": "addDie", "die": { "color": "red", "faces": 6 } }] },
+  { "id": "r1_o", "cost": { "kind": "sumMin", "min": 6 }, "rewards": [{ "kind": "addDie", "die": { "color": "white", "faces": 8 } }] }
+]
